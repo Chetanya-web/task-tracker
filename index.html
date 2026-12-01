@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background">
+
+    <div class="container">
+
+        <h1 class="heading">Task Tracker</h1>
+
+        <div class="input-area">
+            <input type="text" id="taskInput"
+                   placeholder="Enter your task">
+
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <div class="filters">
+            <button onclick="filterTasks('all')">All</button>
+            <button onclick="filterTasks('pending')">Pending</button>
+            <button onclick="filterTasks('completed')">Completed</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+    </div>
+
+    <div>
+   <p class="instructions">
+    If your task gets completed, click on it.
+    It will be crossed out and marked as completed.
+   </p> 
+    </div>
+
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
